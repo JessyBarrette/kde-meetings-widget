@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="lookaheadHours" type="Int">
+      <label>How many hours ahead to show upcoming meetings</label>
+      <default>24</default>
+      <min>24</min>
+      <max>48</max>
+    </entry>
+    <entry name="warnMinutesBefore" type="Int">
+      <label>Minutes before a meeting starts to raise a notification</label>
+      <default>5</default>
+      <min>1</min>
+      <max>60</max>
+    </entry>
+    <entry name="pollIntervalSeconds" type="Int">
+      <label>How often to re-read the calendar, in seconds</label>
+      <default>300</default>
+      <min>60</min>
+      <max>3600</max>
+    </entry>
+  </group>
+</kcfg>

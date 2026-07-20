@@ -1,0 +1,6 @@
+[project]
+name = "kde-meetings"
+version = "0.1.0"
+description = "Backend for the KDE Meetings plasmoid"
+requires-python = ">=3.11"
+dependencies = []

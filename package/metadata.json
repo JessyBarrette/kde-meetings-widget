@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Jessy Barrette",
+                "Email": "jessy.barrette@gmail.com"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Lists today's calendar meetings and an upcoming window, with quick-join links and reminder notifications",
+        "EnabledByDefault": true,
+        "Icon": "view-calendar-day",
+        "Id": "com.jessybarrette.plasma.meetings",
+        "License": "MIT",
+        "Name": "Meetings",
+        "Version": "1.1"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
